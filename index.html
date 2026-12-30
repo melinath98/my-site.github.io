@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YOUR_NAME | AI & Algorithm Portfolio</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0f766e;
+      --accent-soft: #ccfbf1;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+
+    /* Header / Hero */
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2.5rem 2rem;
+      margin-bottom: 2rem;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .badge {
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+    }
+
+    h1 {
+      font-size: 2rem;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.4rem;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 1.05rem;
+      margin-bottom: 1rem;
+    }
+
+    .summary {
+      max-width: 72ch;
+      color: #334155;
+      margin-bottom: 1.25rem;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+
+    /* Sections */
+    section {
+      margin-bottom: 2.5rem;
+    }
+
+    h2 {
+      font-size: 1.35rem;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 0.5rem;
+      margin-bottom: 1.25rem;
+    }
+
+    /* Project Grid */
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .card h3 {
+      font-size: 1.1rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .meta {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 0.75rem;
+    }
+
+    .card ul {
+      padding-left: 1.1rem;
+      font-size: 0.92rem;
+      color: #334155;
+      margin-bottom: 1rem;
+    }
+
+    .card li {
+      margin-bottom: 0.4rem;
+    }
+
+    .tech-stack {
+      font-size: 0.8rem;
+      color: var(--muted);
+      background: var(--bg);
+      padding: 0.4rem 0.65rem;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+    }
+
+    /* Two Column Layout for Education & Skills */
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .list-item {
+      margin-bottom: 1rem;
+    }
+
+    .list-item strong {
+      display: block;
+      font-size: 1rem;
+    }
+
+    .list-item span {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .skill-group {
+      margin-bottom: 0.9rem;
+      font-size: 0.93rem;
+    }
+
+    .skill-group strong {
+      display: inline-block;
+      min-width: 110px;
+      color: var(--text);
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-top: 3rem;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        padding: 1.75rem 1.25rem;
+      }
+      h1 {
+        font-size: 1.65rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Hero / 個人簡介 -->
+    <header>
+      <div class="tag-row">
+        <span class="badge">Computer Vision</span>
+        <span class="badge">Optimization (MILP / OR)</span>
+        <span class="badge">Model Evaluation</span>
+        <span class="badge">AI Platform</span>
+      </div>
+      <h1>YOUR_NAME（你的名字）</h1>
+      <p class="subtitle">AI / Algorithm Engineer · M.S. in Computer Science, NDHU</p>
+      <p class="summary">
+        國立東華大學資訊工程碩士（GPA 4.37/4.5），具備電腦視覺、機器學習與數學最佳化建模實作經驗。
+        重視資料品質、實驗設計與模型錯誤分析（Error Analysis），擁有 TOEIC 870 與美國一學年交換經歷。
+        目前致力於將 AI 模型驗證與最佳化思維落地於企業級智慧製造與 AI 平台。
+      </p>
+      <div class="links">
+        <a href="mailto:your.email@example.com">Email</a>
+        <a href="https://github.com/YOUR_GITHUB" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/YOUR_LINKEDIN" target="_blank">LinkedIn</a>
+        <a href="./resume.pdf" target="_blank">Download CV (PDF)</a>
+      </div>
+    </header>
+
+    <!-- 代表專案 -->
+    <section>
+      <h2>Selected Projects</h2>
+      <div class="project-grid">
+        <article class="card">
+          <div>
+            <h3>Vehicle Re-Identification (VeRi-776)</h3>
+            <p class="meta">2026.11 – 至今</p>
+            <ul>
+              <li>驗證 Vehicle ID 互斥切分後，以 PyTorch / ResNet50 建立跨攝影機檢索流程（37,778 張影像）。</li>
+              <li>比較 CE-only 與 Batch-Hard Triplet Loss、BNNeck、Label Smoothing 配置，mAP 由 67.48% 提升至 71.31%（+3.83 pp），Rank-1 達 92.25%。</li>
+            </ul>
+          </div>
+          <div class="tech-stack">PyTorch · ResNet50 · Metric Learning</div>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>Parking Occupancy Dataset Evaluation</h3>
+            <p class="meta">2026.07 – 至今</p>
+            <ul>
+              <li>分析 6,090 張停車位影像標籤結構，設計 parking-ID-disjoint split 評估未見車位泛化能力。</li>
+              <li>重訓 raw-pixel RBF-SVM baseline，定位 24 筆誤判全數集中於單一未見 ID（group-specific failure）。</li>
+            </ul>
+          </div>
+          <div class="tech-stack">Python · scikit-learn · Data-Centric AI</div>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>多目標供應商採購最佳化 (MILP / QUBO)</h3>
+            <p class="meta">2022.10；2026.11 修訂延伸</p>
+            <ul>
+              <li>建立 3×3 成本、交期與品質 MILP 模型，並以 Python Gurobi 交叉驗證不同決策方案。</li>
+              <li>延伸至 QUBO 建模與模擬退火（D-Wave neal），分析 86.64% 可行率下的解品質限制。</li>
+            </ul>
+          </div>
+          <div class="tech-stack">Gurobi · LINGO · MILP · QUBO</div>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>YOLOv8 車輛偵測 & 傳統人臉辨識</h3>
+            <p class="meta">2021.12 / 2026.08</p>
+            <ul>
+              <li>完成 355 張影像標註轉換與 YOLOv8 Fine-tuning，mAP50 達 0.988、mAP50-95 達 0.643。</li>
+              <li>於人臉辨識專案中主動修正 preprocessing leakage，最佳 Accuracy 達 94.0%。</li>
+            </ul>
+          </div>
+          <div class="tech-stack">YOLOv8 · OpenCV · PCA / LDA · Error Analysis</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 學歷與技術能力 -->
+    <div class="two-col">
+      <section>
+        <h2>Education</h2>
+        <div class="card">
+          <div class="list-item">
+            <strong>國立東華大學｜資訊工程碩士</strong>
+            <span>2021.09 – 2024.11 · GPA 4.37 / 4.5</span>
+            <p style="font-size: 0.9rem; color: #334155; margin-top: 0.25rem;">
+              碩士論文：建立 DEA／兩階段 Network DEA 與 MOP 模型分析效率結果。
+            </p>
+          </div>
+          <div class="list-item">
+            <strong>淡江大學｜英美語言文化學士</strong>
+            <span>2016.09 – 2020.06 · Rank 6/44</span>
+            <p style="font-size: 0.9rem; color: #334155; margin-top: 0.25rem;">
+              美國 Indiana University of Pennsylvania 正式學分交換一學年（Dean’s List × 2）。
+            </p>
+          </div>
+          <div class="list-item" style="margin-bottom: 0;">
+            <strong>相關證照與語言</strong>
+            <span>iPAS AI 應用規劃師初級 (2025.11) · TOEIC 870 (2026.08)</span>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Technical Skills</h2>
+        <div class="card">
+          <div class="skill-group"><strong>程式／資料：</strong>Python, NumPy, Pandas, OpenCV, SciPy, scikit-learn, C/C++</div>
+          <div class="skill-group"><strong>ML / CV：</strong>PyTorch, TensorFlow/Keras, YOLOv8, SVM, PCA/LDA, Error Analysis</div>
+          <div class="skill-group"><strong>最佳化建模：</strong>Gurobi, LINGO, MILP, MOP, DEA/Network DEA, QUBO</div>
+          <div class="skill-group"><strong>其他工具：</strong>Git, WSL/Linux, Gradio, Render</div>
+        </div>
+      </section>
+    </div>
+
+    <footer>
+      © 2026 YOUR_NAME. Built with clean HTML & CSS.
+    </footer>
+  </div>
+</body>
+</html>
